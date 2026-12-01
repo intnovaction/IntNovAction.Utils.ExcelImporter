@@ -42,13 +42,13 @@ namespace IntNovAction.Utils.ExcelImporter.CellProcessors
 
             var cellContent = cell.GetString();
 
-            if (this._options.TrueStrings.Any(p => p.Equals(cellContent, StringComparison.CurrentCultureIgnoreCase)))
+            if (this._options.TrueStrings.Any(p => p.Equals(cellContent, StringComparison.OrdinalIgnoreCase)))
             {
                 property.SetValue(objectToFill, true);
                 return true;
             }
 
-            if (this._options.FalseStrings.Any(p => p.Equals(cellContent, StringComparison.CurrentCultureIgnoreCase)))
+            if (this._options.FalseStrings.Any(p => p.Equals(cellContent, StringComparison.OrdinalIgnoreCase)))
             {
                 property.SetValue(objectToFill, false);
                 return true;

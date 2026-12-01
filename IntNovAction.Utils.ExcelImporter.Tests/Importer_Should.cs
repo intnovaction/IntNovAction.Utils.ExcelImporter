@@ -213,9 +213,10 @@ namespace IntNovAction.Utils.ExcelImporter.Tests
                 lista.Errors.Should().NotBeNull();
                 lista.Errors.Should().BeEmpty();
 
-                lista.ImportedItems.Should().NotBeNullOrEmpty();
-                lista.ImportedItems[0].RowIndex = 1;
-                lista.ImportedItems[4].RowIndex = 5;
+                lista.ImportedItems.Should().HaveCount(5);
+                // The header is in row 1, so the data starts in row 2
+                lista.ImportedItems[0].RowIndex.Should().Be(2);
+                lista.ImportedItems[4].RowIndex.Should().Be(6);
             }
         }
 

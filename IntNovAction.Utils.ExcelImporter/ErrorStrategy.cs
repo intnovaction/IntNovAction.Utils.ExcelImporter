@@ -1,5 +1,8 @@
 ﻿namespace IntNovAction.Utils.ExcelImporter
 {
+    /// <summary>
+    /// What to do with a row that has a cell with an invalid value
+    /// </summary>
     public enum ErrorStrategy
     {
         /// <summary>

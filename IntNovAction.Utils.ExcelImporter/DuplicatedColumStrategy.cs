@@ -1,5 +1,8 @@
 ﻿namespace IntNovAction.Utils.ExcelImporter
 {
+    /// <summary>
+    /// What to do when the header has several columns with the same text
+    /// </summary>
     public enum DuplicatedColumnStrategy
     {
         /// <summary>
