@@ -1,5 +1,6 @@
 # IntNovAction.Utils.ExcelImporter
 
+[![CI](https://github.com/intnovaction/IntNovAction.Utils.ExcelImporter/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/intnovaction/IntNovAction.Utils.ExcelImporter/actions/workflows/ci.yml)
 [![NuGet](https://img.shields.io/nuget/v/IntNovAction.Utils.ExcelImporter.svg)](https://www.nuget.org/packages/IntNovAction.Utils.ExcelImporter)
 [![NuGet downloads](https://img.shields.io/nuget/dt/IntNovAction.Utils.ExcelImporter.svg)](https://www.nuget.org/packages/IntNovAction.Utils.ExcelImporter)
 [![.NET Standard 2.0](https://img.shields.io/badge/.NET%20Standard-2.0-512BD4.svg)](https://learn.microsoft.com/dotnet/standard/net-standard)
@@ -578,7 +579,7 @@ Do you need to integrate Excel imports or other .NET developments into your appl
 Issues and pull requests are welcome at [GitHub](https://github.com/intnovaction/IntNovAction.Utils.ExcelImporter).
 
 1. Fork the repository and create a branch.
-2. Build and run the tests: `dotnet test`.
+2. Build and run the tests (the test project needs the .NET 10 SDK): `dotnet test`.
 3. Add tests for your change and open a pull request against `master`.
 
 ## License

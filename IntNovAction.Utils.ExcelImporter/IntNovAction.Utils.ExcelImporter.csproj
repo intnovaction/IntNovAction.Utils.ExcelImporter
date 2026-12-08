@@ -4,10 +4,10 @@
     <TargetFramework>netstandard2.0</TargetFramework>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-    <PackageProjectUrl>https://github.com/intnovaction/IntNovAction.Utils.ExcelImporter</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/IntNovAction/IntNovAction.Utils.ExcelImporter</PackageProjectUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <RepositoryUrl>https://github.com/intnovaction/IntNovAction.Utils.ExcelImporter</RepositoryUrl>
+    <RepositoryUrl>https://github.com/IntNovAction/IntNovAction.Utils.ExcelImporter</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageTags>excel;xlsx;import;importer;closedxml;poco;mapping;spreadsheet</PackageTags>
     <Authors>IntNovAction</Authors>
@@ -39,17 +39,13 @@ Improvements:
     <AssemblyVersion>3.0.0.0</AssemblyVersion>
     <FileVersion>3.0.0.0</FileVersion>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
     <IncludeSymbols>true</IncludeSymbols>
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <NoWarn>$(NoWarn);CS1591</NoWarn>
 
   </PropertyGroup>
-
-  <ItemGroup>
-    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="1.0.0" PrivateAssets="All" />
-  </ItemGroup>
-
 
   <ItemGroup>
     <None Include="..\README.md" Pack="true" PackagePath="\" />
